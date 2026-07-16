@@ -1,0 +1,6 @@
+{
+  "name": "LaTeX Mosaic Creator",
+  "description": "An unusual mosaic creator that transforms images into stunning mathematical artwork using customizable LaTeX typesetting characters, complete with color mapping, grayscale options, and custom dithering filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
